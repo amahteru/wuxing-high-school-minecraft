@@ -1,0 +1,10 @@
+# 玩家数据（背包、位置、统计、进度、领地）
+/playerdata/
+/stats/
+/advancements/
+/data/openpartiesandclaims/
+
+# 游戏运行时文件和临时备份
+/session.lock
+/level.dat_old
+/level[0-9]*.dat
