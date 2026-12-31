@@ -8,3 +8,6 @@
 /WuGao/session.lock
 /WuGao/level.dat_old
 /WuGao/level[0-9]*.dat
+
+# 网上下载的参考图，版权归原作者，只留在本地
+/references/local/
