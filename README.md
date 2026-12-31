@@ -6,4 +6,4 @@
 
 ## 协议
 
-本项目采用 [CC BY-NC-SA 4.0 许可证](./LICENSE) 授权。
+本项目采用 [CC BY-SA 4.0 许可证](./LICENSE) 授权。
